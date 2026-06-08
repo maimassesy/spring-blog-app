@@ -42,7 +42,7 @@
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/daniellaera/spring-blog-app.git
+git clone https://github.com/maimassesy/spring-blog-app.git
 cd spring-blog-app
 ```
 
